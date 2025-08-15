@@ -1,15 +1,15 @@
 script.js
 const cardArray = [
-    { name: 'dog', img: 'img/dog.jpeg' },
-    { name: 'dog', img: 'img/dog.jpeg' },
-    { name: 'horse', img: 'img/horse.png' },
-    { name: 'horse', img: 'img/horse.png' },
-    { name: 'cat', img: 'img/cat.png' },
-    { name: 'cat', img: 'img/cat.png' },
-    { name: 'fish', img: 'img/fish.jpeg' },
-    { name: 'fish', img: 'img/fish.jpeg' },
-    { name: 'bird', img:'img/images.jpeg'},
-    { name: 'bird', img: 'img/images.jpeg'}
+    { name: 'dog', img: '' },
+    { name: 'dog', img: '' },
+    { name: 'horse', img: '' },
+    { name: 'horse', img: '' },
+    { name: 'cat', img: '' },
+    { name: 'cat', img: '' },
+    { name: 'fish', img: '' },
+    { name: 'fish', img: '' },
+    { name: 'bird', img:''},
+    { name: 'bird', img: ''}
     ];
     const grid = document.getElementById('grid');
     let cardsChosen = [], cardsChosenId = [], cardsWon = [];
